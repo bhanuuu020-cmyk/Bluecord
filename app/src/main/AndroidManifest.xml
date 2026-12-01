@@ -10,7 +10,7 @@
         android:label="@string/app_name"
         android:supportsRtl="true"
         android:theme="@style/AppTheme"
-        android:icon="@mipmap/ic_launcher"
+        android:icon="app/src/main/res/2128F339-43EE-477F-AA00-E9B3EBA8B132.png"
         <activity android:name="com.discord.MainActivity" android:exported="true">
             <intent-filter>
                 <action android:name="android.intent.action.MAIN" />
